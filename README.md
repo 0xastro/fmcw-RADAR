@@ -146,7 +146,7 @@ For the modular design, we use the subframe as a base element to design and deve
 2. Chirp 2 -> Tx2
 3. Chirp 3 -> Tx3
 
-This allows the generation of a 12 virtual recieve antenna array. Accordingly, this leads to a higher and better angular resolution.
+This allows the generation of a 12 virtual receive antenna array. Accordingly, this leads to a higher and better angular resolution.
 ```
 N_Tx =3;
 N_Rx =4;
